@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" fill="none"><style>@media (prefers-reduced-motion:no-preference){.h{animation:h 2.4s linear infinite}}@keyframes h{to{stroke-dashoffset:-22}}</style>
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#a1e5d0" stop-opacity=".35"/><stop offset="1" stop-color="#a1e5d0" stop-opacity="0"/></linearGradient><linearGradient id="h"><stop stop-color="#e0ac6b" stop-opacity=".32"/><stop offset="1" stop-color="#e0ac6b" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M42 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M84 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M126 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M168 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M210 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M252 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M294 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M336 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M378 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M420 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M462 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M504 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M546 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M588 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M630 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M672 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M714 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M756 20V260" stroke="#3f6664" stroke-width="1" opacity=".5" stroke-dasharray="2 8"/>
+<path d="M0 196L42 184L84 190L126 168L168 172L210 150L252 158L294 132L336 138L378 118L378 260L0 260Z" fill="url(#g)"/>
+<path d="M378 118Q560 90 760 6L760 230Q560 150 378 118Z" fill="url(#h)"/>
+<path d="M0 196L42 184L84 190L126 168L168 172L210 150L252 158L294 132L336 138L378 118" stroke="#a1e5d0" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M378 118Q560 90 760 6" stroke="#e0ac6b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" class="h"/>
+<path d="M378 118Q560 104 760 62" stroke="#e0ac6b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" class="h"/>
+<path d="M378 118Q560 118 760 118" stroke="#e0ac6b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" class="h"/>
+<path d="M378 118Q560 134 760 174" stroke="#e0ac6b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" class="h"/>
+<path d="M378 118Q560 150 760 230" stroke="#e0ac6b" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" class="h"/>
+<circle cx="0.0" cy="196.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="42.0" cy="184.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="84.0" cy="190.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="126.0" cy="168.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="168.0" cy="172.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="210.0" cy="150.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="252.0" cy="158.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="294.0" cy="132.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="336.0" cy="138.0" r="4.5" fill="#a1e5d0" opacity="1.00" />
+<circle cx="378.0" cy="118.0" r="20" fill="#a1e5d0" opacity="0.25" />
+<circle cx="378.0" cy="118.0" r="9" fill="#e9fff7" opacity="1.00" />
+</svg>

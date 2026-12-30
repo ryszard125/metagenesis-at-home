@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 260" fill="none"><style>@media (prefers-reduced-motion:no-preference){.p{animation:f 5s linear infinite}}@keyframes f{from{stroke-dashoffset:4}to{stroke-dashoffset:-100}}</style>
+<g transform="translate(28 -2) scale(.85)"><path d="M44 72C104 72 104 72 164 72" stroke="#5fae98" stroke-width="1.6" />
+<path d="M44 72C104 72 104 72 164 72" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-20" style="animation-delay:-0.0s"/>
+<circle cx="44.0" cy="72.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="164.0" cy="72.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<path d="M216 72C276 72 276 36 336 36" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 72C276 72 276 36 336 36" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-30" style="animation-delay:-0.9s"/>
+<path d="M216 72C276 72 276 72 336 72" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 72C276 72 276 72 336 72" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-36" style="animation-delay:-1.45s"/>
+<path d="M216 72C276 72 276 108 336 108" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 72C276 72 276 108 336 108" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-42" style="animation-delay:-2.0s"/>
+<circle cx="216.0" cy="72.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="336.0" cy="36.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<circle cx="336.0" cy="72.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<circle cx="336.0" cy="108.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<path d="M44 154C104 154 104 190 164 190" stroke="#5fae98" stroke-width="1.6" />
+<path d="M44 154C104 154 104 190 164 190" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-40" style="animation-delay:-1.8s"/>
+<path d="M44 190C104 190 104 190 164 190" stroke="#5fae98" stroke-width="1.6" />
+<path d="M44 190C104 190 104 190 164 190" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-46" style="animation-delay:-2.35s"/>
+<path d="M44 226C104 226 104 190 164 190" stroke="#5fae98" stroke-width="1.6" />
+<path d="M44 226C104 226 104 190 164 190" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-52" style="animation-delay:-2.9s"/>
+<circle cx="44.0" cy="154.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="44.0" cy="190.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="44.0" cy="226.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="164.0" cy="190.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<path d="M216 154C276 154 276 154 336 154" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 154C276 154 276 154 336 154" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-50" style="animation-delay:-2.7s"/>
+<path d="M216 154C276 154 276 190 336 190" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 154C276 154 276 190 336 190" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-56" style="animation-delay:-3.25s"/>
+<path d="M216 154C276 154 276 226 336 226" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 154C276 154 276 226 336 226" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-62" style="animation-delay:-3.8s"/>
+<path d="M216 190C276 190 276 154 336 154" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 190C276 190 276 154 336 154" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-68" style="animation-delay:-4.35s"/>
+<path d="M216 190C276 190 276 190 336 190" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 190C276 190 276 190 336 190" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-74" style="animation-delay:-4.9s"/>
+<path d="M216 190C276 190 276 226 336 226" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 190C276 190 276 226 336 226" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-80" style="animation-delay:-5.45s"/>
+<path d="M216 226C276 226 276 154 336 154" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 226C276 226 276 154 336 154" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-86" style="animation-delay:-6.0s"/>
+<path d="M216 226C276 226 276 190 336 190" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 226C276 226 276 190 336 190" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-22" style="animation-delay:-6.55s"/>
+<path d="M216 226C276 226 276 226 336 226" stroke="#5fae98" stroke-width="1.6" />
+<path d="M216 226C276 226 276 226 336 226" stroke="#e9fff7" stroke-width="3" class="p" pathLength="100" stroke-linecap="round" stroke-dasharray="4 200" stroke-dashoffset="-28" style="animation-delay:-7.1s"/>
+<circle cx="216.0" cy="154.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="216.0" cy="190.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="216.0" cy="226.0" r="9" fill="#a1e5d0" opacity="1.00" />
+<circle cx="336.0" cy="154.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<circle cx="336.0" cy="190.0" r="9" fill="#e0ac6b" opacity="1.00" />
+<circle cx="336.0" cy="226.0" r="9" fill="#e0ac6b" opacity="1.00" /></g>
+</svg>
